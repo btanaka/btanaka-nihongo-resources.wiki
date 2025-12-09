@@ -1,4 +1,4 @@
-# Welcome to the btanaka-nihongo-resources wiki
+# btanaka-nihongo-resources wiki
 
 Here in 2025, there's a wealth of helpful resources available for those interested in learning Japanese.
 
