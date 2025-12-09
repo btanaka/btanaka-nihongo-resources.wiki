@@ -15,4 +15,7 @@ Well-respected [textbook from the Japan Times](https://genki3.japantimes.co.jp/e
 A wealth of learning resources. In their words: _"We are building tools and writing about the Japanese language for our past-selves: people who were (and still are) excited about learning. Then we are sharing everything we can with you. We want to be the Japanese teacher we never had, for you."_ [https://www.tofugu.com/](https://www.tofugu.com/)
 
 ### Renshuu
-An indispensable resource for learning hiragana, katakana, kanji, vocabulary, grammar, and more. The learning systems are well-designed and configurable. I visit Renshuu every day, and it has been a huge help. [https://www.renshuu.org/](https://www.renshuu.org)
+An indispensable resource for learning hiragana, katakana, kanji, vocabulary, grammar, and more. The learning systems are amazingly well-designed and configurable. I visit Renshuu every day, and it has been a huge help. [https://www.renshuu.org/](https://www.renshuu.org)
+
+### WaniKani
+A great resource for learning kanji. Made by the folks at Tofugu. Kanji is very challenging to learn, and WaniKani makes it fun and easier than other methods. Along with Renshuu, I visit WaniKani every day -- often multiple times a day. [https://www.wanikani.com/](https://www.wanikani.com)
