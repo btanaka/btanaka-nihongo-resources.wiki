@@ -25,3 +25,6 @@ Want a big collection of Creative Commons-licensed Japanese books to practice yo
 
 ### Yomitan plugin
 Yomitan is an "open-source browser extension designed as a pop-up dictionary for language learners, particularly popular among those studying Japanese. It allows users to hover over words while reading online or in digital texts and instantly see detailed definitions, native audio pronunciations, example sentences, and more—right where they are, without switching tabs or apps." Very useful, especially if -- like me -- you can _almost_ read at a basic level but get stuck all the time. [https://yomitan.wiki/](https://yomitan.wiki)
+
+### Anki flashcards
+Do you like to augment your learning with flashcards? Anki is the heavyweight champ. To discover useful decks to install, I generally search Reddit, particularly /r/learnJapanese. (I guess that's another tip; that subreddit can be helpful.) [https://apps.ankiweb.net/](https://apps.ankiweb.net) 
