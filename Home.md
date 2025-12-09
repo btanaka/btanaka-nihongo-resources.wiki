@@ -19,3 +19,6 @@ An indispensable resource for learning hiragana, katakana, kanji, vocabulary, gr
 
 ### WaniKani
 A great resource for learning kanji. Made by the folks at Tofugu. Kanji is very challenging to learn, and WaniKani makes it fun and easier than other methods. Along with Renshuu, I visit WaniKani every day -- often multiple times a day. [https://www.wanikani.com/](https://www.wanikani.com)
+
+### Tadoku.org
+Want a big collection of Creative Commons-licensed Japanese books to practice your reading? Tadoku is the place to go. The books are organized by Japanese reading level. For beginners, you can start with what are basically baby-level books. But hey, when we're just starting out, we're all babies. Many of the books have read-along/shadowing versions on YouTube as well. [https://tadoku.org/japanese/en/free-books-en/](https://tadoku.org/japanese/en/free-books-en/)
