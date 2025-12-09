@@ -28,3 +28,6 @@ Yomitan is an "open-source browser extension designed as a pop-up dictionary for
 
 ### Anki flashcards
 Do you like to augment your learning with flashcards? Anki is the heavyweight champ. To discover useful decks to install, I generally search Reddit, particularly /r/learnJapanese. (I guess that's another tip; that subreddit can be helpful.) [https://apps.ankiweb.net/](https://apps.ankiweb.net) 
+
+### Pimsleur
+For conversational, spoken Japanese practice, it's hard to beat Pimsleur. They've been around forever for a reason. Repetitive practice of practical phrases is valuable, especially if part (or all) of your goal is to speak and understand Japanese for travel. [Here's the official site](https://www.pimsleur.com/learn-japanese/), but I, personally, use [http://audible.com](http://audible.com) to listen to the lessons. Note that the big shortcoming of using Audible for Pimsleur is that you don't get access to the PDFs, as far as I've been able to tell. If you're on a budget, some public libraries -- especially in California and other regions -- offer free access to Pimsleur courses through their digital lending platforms like Hoopla or Libby
