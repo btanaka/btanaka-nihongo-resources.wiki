@@ -30,4 +30,13 @@ Yomitan is an "open-source browser extension designed as a pop-up dictionary for
 Do you like to augment your learning with flashcards? Anki is the heavyweight champ. To discover useful decks to install, I generally search Reddit, particularly /r/learnJapanese. (I guess that's another tip; that subreddit can be helpful.) [https://apps.ankiweb.net/](https://apps.ankiweb.net) 
 
 ### Pimsleur
-For conversational, spoken Japanese practice, it's hard to beat Pimsleur. They've been around forever for a reason. Repetitive practice of practical phrases is valuable, especially if part (or all) of your goal is to speak and understand Japanese for travel. [Here's the official site](https://www.pimsleur.com/learn-japanese/), but I, personally, use [http://audible.com](http://audible.com) to listen to the lessons. Note that the big shortcoming of using Audible for Pimsleur is that you don't get access to the PDFs, as far as I've been able to tell. If you're on a budget, some public libraries -- especially in California and other regions -- offer free access to Pimsleur courses through their digital lending platforms like Hoopla or Libby
+For conversational, spoken Japanese practice, it's hard to beat Pimsleur. They've been around forever for a reason. Repetitive practice of practical phrases is valuable, especially if part (or all) of your goal is to speak and understand Japanese for travel. [Here's the official site](https://www.pimsleur.com/learn-japanese/), but I, personally, use [http://audible.com](http://audible.com) to listen to the lessons. Note that the big shortcoming of using Audible for Pimsleur is that you don't get access to the PDFs, as far as I've been able to tell. If you're on a budget, some public libraries -- especially in California and other regions -- offer free access to Pimsleur courses through their digital lending platforms like Hoopla or Libby.
+
+### YouTube
+YouTube has a gazillion helpful videos for learning Japanese. Some channels I've found helpful:
+- [ToKini Andy](https://www.youtube.com/@ToKiniAndy) Great lessons on grammar, vocabulary, et cetera. Very clear explanations and examples. Note that he often teaches Genki, so if you're stuck on a particular chapter, or if you need additional explanations from an experienced teacher, ToKini Andy is a great resource.
+- [Japanese super immersion](https://www.youtube.com/@JSI55) Listening practice at specific N levels. Just two dudes having casual conversations in clear Japanese.
+- [けんさんおかえり / Japanese Conversations](https://www.youtube.com/@kensanokaeri) Easy-to-follow listening practice. 
+- [Game Gengo ゲーム言語](https://www.youtube.com/@GameGengo) Helpful Japanese lessons. Uses snippets from video games as examples in the lessons.
+- [Kaname Naito](https://www.youtube.com/@kanamenaito/videos) Helpful Japanese lessons. 
+This is obviously not an exhaustive list. Search yourself for topics you're interested in. There's a ridiculous amount of content out there.
