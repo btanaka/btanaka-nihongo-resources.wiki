@@ -1,4 +1,4 @@
-# Welcome to the btanaka-nihongo-resources wiki!
+# Welcome to the btanaka-nihongo-resources wiki
 
 Here in 2025, there's a wealth of helpful resources available for those interested in learning Japanese.
 
@@ -11,5 +11,5 @@ Rotating through some (or all!) of these resources daily is a great way to make 
 ### Genki
 Well-respected [textbook from the Japan Times](https://genki3.japantimes.co.jp/en/). Currently, the most recent edition is 3rd edition. Also [available on Amazon](https://www.amazon.com/Genki-Vol-1-Textbook-3e-ed/dp/4789017303). (Not an affiliate link.)
 
-### 
-
+### Tofugu
+A wealth of learning resources. In their words: _"We are building tools and writing about the Japanese language for our past-selves: people who were (and still are) excited about learning. Then we are sharing everything we can with you. We want to be the Japanese teacher we never had, for you."_ [https://www.tofugu.com/](https://www.tofugu.com/)
