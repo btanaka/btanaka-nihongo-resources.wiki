@@ -39,4 +39,11 @@ YouTube has a gazillion helpful videos for learning Japanese. Some channels I've
 - [けんさんおかえり / Japanese Conversations](https://www.youtube.com/@kensanokaeri) Easy-to-follow listening practice. 
 - [Game Gengo ゲーム言語](https://www.youtube.com/@GameGengo) Helpful Japanese lessons. Uses snippets from video games as examples in the lessons.
 - [Kaname Naito](https://www.youtube.com/@kanamenaito/videos) Helpful Japanese lessons. 
-This is obviously not an exhaustive list. Search yourself for topics you're interested in. There's a ridiculous amount of content out there.
+
+This is obviously not an exhaustive list. Search yourself for videos about topics you're interested in. There's a ridiculous amount of content out there.
+
+### Duolingo
+I'm in the camp that thinks Duolingo is a great way to start building a daily habit of learning Japanese, but ultimately, I don't feel it's as effective as other methods.
+
+### LLMs
+I've had good experiences with LLMs such as Claude, Gemini, etc as augmentations to my learning, generally through [http://duck.ai](http://duck.ai) and selecting Claude Haiku 3.5 (The current version at the time of this writing). They can be used to answer questions, provide quick lookups of vocabulary with additional info, create quizzes at specific JLPT levels, make up paragraphs at specific JLPT levels for reading practice, etc. HOWEVER, note that they make mistakes and, because they make mistakes, they are not entirely trustworthy learning tools. 
