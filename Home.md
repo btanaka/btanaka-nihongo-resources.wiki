@@ -22,3 +22,6 @@ A great resource for learning kanji. Made by the folks at Tofugu. Kanji is very 
 
 ### Tadoku.org
 Want a big collection of Creative Commons-licensed Japanese books to practice your reading? Tadoku is the place to go. The books are organized by Japanese reading level. For beginners, you can start with what are basically baby-level books. But hey, when we're just starting out, we're all babies. Many of the books have read-along/shadowing versions on YouTube as well. [https://tadoku.org/japanese/en/free-books-en/](https://tadoku.org/japanese/en/free-books-en/)
+
+### Yomitan plugin
+Yomitan is an "open-source browser extension designed as a pop-up dictionary for language learners, particularly popular among those studying Japanese. It allows users to hover over words while reading online or in digital texts and instantly see detailed definitions, native audio pronunciations, example sentences, and more—right where they are, without switching tabs or apps." [https://yomitan.wiki/](https://yomitan.wiki)
