@@ -46,6 +46,11 @@ This is obviously not an exhaustive list. Search yourself for videos about topic
 ### Anki flashcards
 Do you like to augment your learning with flashcards? Anki is the heavyweight champ. To discover useful decks to install, I generally search Reddit, particularly /r/learnJapanese. (I guess that's another tip; that subreddit can be helpful.) [https://apps.ankiweb.net/](https://apps.ankiweb.net) 
 
+### mastodon.jp
+`reading-practice`
+
+This instance of Mastodon is primarily in Japanese. It can be fun deciphering people's toots. [mastondon.jp](https://mstdn.jp/public/local)
+
 ### NHK Web Easy
 `reading-practice`
 
