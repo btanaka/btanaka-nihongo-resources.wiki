@@ -46,6 +46,11 @@ This is obviously not an exhaustive list. Search yourself for videos about topic
 ### Anki flashcards
 Do you like to augment your learning with flashcards? Anki is the heavyweight champ. To discover useful decks to install, I generally search Reddit, particularly /r/learnJapanese. (I guess that's another tip; that subreddit can be helpful.) [https://apps.ankiweb.net/](https://apps.ankiweb.net) 
 
+### NHK Web Easy
+`reading-practice`
+
+Read a simplified version of NHK news intended for children and learners. [NHK Web Easy](https://news.web.nhk/news/easy/)
+
 ### Podcasts, Assorted
 I haven't thoroughly sorted out which podcasts I recommend most, but here are the ones I'm aware of:
 - [Learn Japanese Pod](https://learnjapanesepod.com/)
@@ -53,10 +58,14 @@ I haven't thoroughly sorted out which podcasts I recommend most, but here are th
 - [Akane's Japanese Class](https://akanesenseijp.com/)
 - [Japanese with Teppei and Noriko](https://teppeinorikojapanese.com/)
 
-### Sakura Radio (for listening practice)
+### Sakura Radio
+`listening-practice`
+
 This website features a live stream of Japanese radio. Great for listening practice. Sometimes the content is in English, but mainly it's in Japanese. [Sakura Radio](https://sakuraradio.com/)
 
 ### Tadoku.org
+`reading-practice`
+
 Want a big collection of Creative Commons-licensed Japanese books to practice your reading? Tadoku is the place to go. The books are organized by Japanese reading level. For beginners, you can start with what are basically baby-level books. But hey, when we're just starting out, we're all babies. Many of the books have read-along/shadowing versions on YouTube as well. [https://tadoku.org/japanese/en/free-books-en/](https://tadoku.org/japanese/en/free-books-en/)
 
 ### Tofugu
