@@ -1,5 +1,7 @@
 Stuff to add:
 
+Bunpro. Similar to WK but for grammar. "You can link wanikani and bunpro and it will sync your known vocab and hide furigana."
+
 Video Games. eg. Wagotabi game on Steam/iOS/Android
 
 Shows with Japanese dubs. eg. Slow Horses etc on ATV+
