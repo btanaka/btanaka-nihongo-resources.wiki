@@ -49,7 +49,7 @@ Do you like to augment your learning with flashcards? Anki is the heavyweight ch
 ### mastodon.jp
 `reading-practice`
 
-This instance of Mastodon is primarily in Japanese. It can be fun deciphering people's toots. [mastondon.jp](https://mstdn.jp/public/local)
+This instance of Mastodon is primarily in Japanese. It can be fun deciphering people's toots. [mastodon.jp](https://mstdn.jp/public/local)
 
 ### NHK Web Easy
 `reading-practice`
