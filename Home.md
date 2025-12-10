@@ -1,5 +1,6 @@
 # btanaka-nihongo-resources wiki
 
+## Introduction
 Here in 2025, there's a wealth of helpful resources available for those interested in learning Japanese.
 
 I've been compiling a list of these resources for my own use, but I'm making the list available to the public since I often find myself sharing items from it. 
