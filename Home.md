@@ -8,6 +8,11 @@ Since I'm currently sub-JLPT N5, the resources here are geared towards N5-level 
 
 Rotating through some (or all!) of these resources daily is a great way to make progress in your Japanese learning quest.
 
+## How this page is organized
+- I've divided the resources into three categories:
+> - Resources I use daily
+> - Resources I use occasionally
+> - Resources I don't use but can be useful
 
 ## Resources I use daily
 
@@ -30,6 +35,7 @@ YouTube has a gazillion helpful videos for learning Japanese. Some channels I've
 - [けんさんおかえり / Japanese Conversations](https://www.youtube.com/@kensanokaeri) Easy-to-follow listening practice. 
 - [Game Gengo ゲーム言語](https://www.youtube.com/@GameGengo) Helpful Japanese lessons. Uses snippets from video games as examples in the lessons.
 - [Kaname Naito](https://www.youtube.com/@kanamenaito/videos) Helpful Japanese lessons. 
+- [Shiro Neko Japanese](https://www.youtube.com/@ShiroNekoJapanese) Helpful Japanese lessons.
 
 This is obviously not an exhaustive list. Search yourself for videos about topics you're interested in. There's a ridiculous amount of content out there.
 
@@ -44,6 +50,9 @@ Want a big collection of Creative Commons-licensed Japanese books to practice yo
 
 ### Tofugu
 A wealth of learning resources. In their words: _"We are building tools and writing about the Japanese language for our past-selves: people who were (and still are) excited about learning. Then we are sharing everything we can with you. We want to be the Japanese teacher we never had, for you."_ [https://www.tofugu.com/](https://www.tofugu.com/)
+
+### Udemy
+Online video courses in Japanese. Lecture and quiz format. For example, I am currently working through [日本語能力試験N5対応教材 (JLPT N5 Level Elementary Japanese Study Course)](https://www.udemy.com/course/japanese-n5-course/)
 
 ### Yomitan plugin
 Yomitan is an "open-source browser extension designed as a pop-up dictionary for language learners, particularly popular among those studying Japanese. It allows users to hover over words while reading online or in digital texts and instantly see detailed definitions, native audio pronunciations, example sentences, and more—right where they are, without switching tabs or apps." Very useful, especially if -- like me -- you can _almost_ read at a basic level but get stuck all the time. [https://yomitan.wiki/](https://yomitan.wiki)
