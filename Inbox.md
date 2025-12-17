@@ -1,5 +1,7 @@
 # Stuff to add:
 
+Specific YouTube videos for help with specific topics (as opposed to / in addition to channels
+
 Bunpro. Similar to WK but for grammar. "You can link wanikani and bunpro and it will sync your known vocab and hide furigana."
 
 Podcast: nihongo con teppei
