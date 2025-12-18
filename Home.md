@@ -61,6 +61,7 @@ I haven't thoroughly sorted out which podcasts I recommend most, but here are th
 - [Learn Japanese Pod](https://learnjapanesepod.com/)
 - [Learn Japanese | JapanesePod101.com](https://podcasts.apple.com/us/podcast/learn-japanese-japanesepod101-com-audio/id112831729)
 - [Akane's Japanese Class](https://akanesenseijp.com/)
+- [Nihongo con Teppei](https://nihongoconteppei.com) (or [via Apple Podcasts](https://podcasts.apple.com/us/podcast/japanese-podcast-for-beginners-nihongo-con-teppei/id1471500012))
 - [Japanese with Teppei and Noriko](https://teppeinorikojapanese.com/)
 
 ### Sakura Radio
