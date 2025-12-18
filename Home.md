@@ -37,6 +37,7 @@ YouTube has a gazillion helpful videos for learning Japanese. Some channels I've
 - [Game Gengo ゲーム言語](https://www.youtube.com/@GameGengo) Helpful Japanese lessons. Uses snippets from video games as examples in the lessons.
 - [Kaname Naito](https://www.youtube.com/@kanamenaito/videos) Helpful Japanese lessons. 
 - [Shiro Neko Japanese](https://www.youtube.com/@ShiroNekoJapanese) Helpful Japanese lessons.
+- [かなまとぺ Kanamatope](https://www.youtube.com/@KanamatopeJapanese) Practical Japanese tutoring. Clear examples and explanations of real-life situations.
 
 This is obviously not an exhaustive list. Search yourself for videos about topics you're interested in. There's a ridiculous amount of content out there.
 
