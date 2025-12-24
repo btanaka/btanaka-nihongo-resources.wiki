@@ -47,6 +47,9 @@ This is obviously not an exhaustive list. Search yourself for videos about topic
 ### Anki flashcards
 Do you like to augment your learning with flashcards? Anki is the heavyweight champ. To discover useful decks to install, I generally search Reddit, particularly /r/learnJapanese. (I guess that's another tip; that subreddit can be helpful.) [https://apps.ankiweb.net/](https://apps.ankiweb.net) 
 
+### Jisho
+Online dictionary. Good for looking up words. Note: Apparently, there is some criticism of the example sentences provided by Jisho. I am not expert enough to comment on that, but it is handy as a dictionary. [jisho.org](https://jisho.org/)
+
 ### mastodon.jp
 `reading-practice`
 
