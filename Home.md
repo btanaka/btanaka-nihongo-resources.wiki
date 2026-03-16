@@ -68,10 +68,10 @@ I haven't thoroughly sorted out which podcasts I recommend most, but here are th
 - [Nihongo con Teppei](https://nihongoconteppei.com) (or [via Apple Podcasts](https://podcasts.apple.com/us/podcast/japanese-podcast-for-beginners-nihongo-con-teppei/id1471500012))
 - [Japanese with Teppei and Noriko](https://teppeinorikojapanese.com/)
 
-### Sakura Radio
+### J-Breeze Radio (Was: Sakura Radio)
 `listening-practice`
 
-This website features a live stream of Japanese radio. Great for listening practice. Sometimes the content is in English, but mainly it's in Japanese. [Sakura Radio](https://sakuraradio.com/)
+This website features a live stream of Japanese radio. Great for listening practice. Sometimes the content is in English, but mainly it's in Japanese. [J-Breeze Radio](https://www.jbreezeradio.com) (was: [Sakura Radio](https://sakuraradio.com/))
 
 ### Tadoku.org
 `reading-practice`
