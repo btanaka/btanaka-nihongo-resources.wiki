@@ -15,3 +15,5 @@ Various Netflix shows. Hint: There's that youtube video that suggests a bunch.
 Japanese instance of Mastodon.
 
 Helpful subreddits.
+
+https://japanese.todaiinews.com/en for reading practice and mock exams/tests.
