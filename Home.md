@@ -45,10 +45,10 @@ This is obviously not an exhaustive list. Search yourself for videos about topic
 ## Resources I use occasionally
 
 ### Anki flashcards
-Do you like to augment your learning with flashcards? Anki is the heavyweight champ. To discover useful decks to install, I generally search Reddit, particularly /r/learnJapanese. (I guess that's another tip; that subreddit can be helpful.) [https://apps.ankiweb.net/](https://apps.ankiweb.net) 
+Do you like to augment your learning with flashcards? Anki is the heavyweight champ. To discover useful decks to install, I generally search Reddit, particularly /r/learnJapanese. (I guess that's another tip; that subreddit can be helpful.) [https://apps.ankiweb.net/](https://apps.ankiweb.net) Decks that I have found useful: [Genki 1 Vocab with Audio (3rd edition)](https://ankiweb.net/shared/info/609908380); 
 
 ### Jisho
-Online dictionary. Good for looking up words. Note: Apparently, there is some criticism of the example sentences provided by Jisho (eg. unnatural or occasionally incorrect). I am not expert enough to comment on that, but it is handy as a dictionary. [jisho.org](https://jisho.org/)
+Online dictionary. Good for looking up words. Note: Apparently, there is some criticism of the example sentences provided by Jisho (eg. unnatural or occasionally incorrect). I am not expert enough to comment on that, but it is handy as a dictionary. [jisho.org](https://jisho.org/) [Japanese JLPT N5 Vocab & Kanji](https://ankiweb.net/shared/info/310759435)
 
 ### mastodon.jp
 `reading-practice`
