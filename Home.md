@@ -71,6 +71,10 @@ I haven't thoroughly sorted out which podcasts I recommend most, but here are th
 ### J-Breeze Radio (Was: Sakura Radio)
 `listening-practice`
 
+### ANNnewsCH
+`listening-practice`
+The YouTube arm of the All-Nippon News Network. Parent company: The Asahi Shimbun. Live streams for immersion/listening practice. [ANNnewsCH](https://www.youtube.com/@ANNnewsCH)
+
 This website features a live stream of Japanese radio. Great for listening practice. Sometimes the content is in English, but mainly it's in Japanese. [J-Breeze Radio](https://www.jbreezeradio.com) (was: [Sakura Radio](https://sakuraradio.com/))
 
 ### Tadoku.org
