@@ -1,5 +1,7 @@
 # Stuff to add:
 
+Add a page for "tips and tricks that have worked for me"
+
 Add Bunpro
 
 Specific YouTube videos for help with specific topics (as opposed to / in addition to channels
