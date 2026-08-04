@@ -100,6 +100,8 @@ I've had good experiences with LLMs such as Claude, Gemini, etc as augmentations
 ### Duolingo
 I'm in the camp that thinks Duolingo is a great way to start building a daily habit of learning Japanese, but ultimately, I don't feel it's as effective as other methods. August 2026 update: Increasingly, people are reporting egregious errors in Duolingo's Japanese material. I'm downgrading my recommendation form "useful but ultimately not optimal" to "avoid using it".
 
+## Tips & Tricks
+
 ### Renshuu Tips
 The more I use the various SRS offerings, the more I appreciate Renshuu's features and wealth of information. You can do SO MUCH with it. However, like with many things that are powerful and feature-rich, it can be daunting to use it well. Here is a bullet list of tips that I've discovered:
 * Spend a little time figuring out how to populate and arrange your Mastery Schedules. //TODO: add more detail
