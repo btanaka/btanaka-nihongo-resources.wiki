@@ -1,5 +1,11 @@
 # Stuff to add:
 
+Aug 2026 update which resources i use and generally tidy up, based on current practices.
+
+Consider expanding tips and tricks to include stuff like associative recall techniques.
+
+Page is getting big. Break into separate pages?
+
 Add a page for "tips and tricks that have worked for me"
 
 Add Bunpro
