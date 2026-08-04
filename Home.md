@@ -99,7 +99,7 @@ I've had good experiences with LLMs such as Claude, Gemini, etc as augmentations
 ## Resources I don't use but can be useful
 
 ### Duolingo
-I'm in the camp that thinks Duolingo is a great way to start building a daily habit of learning Japanese, but ultimately, I don't feel it's as effective as other methods. August 2026 update: Increasingly, people are reporting egregious errors in Duolingo's Japanese material. I'm downgrading my recommendation form "useful but ultimately not optimal" to "avoid using it".
+I'm in the camp that thinks Duolingo is a great way to start building a daily habit of learning Japanese, but ultimately, I don't feel it's as effective as other methods. **August 2026 update: Increasingly, people are reporting egregious errors in Duolingo's Japanese material. I'm downgrading my recommendation form "useful but ultimately not optimal" to "avoid using it".**
 
 ## Tips & Tricks
 
