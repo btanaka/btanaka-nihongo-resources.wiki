@@ -14,6 +14,7 @@ Rotating through some (or all!) of these resources daily is a great way to make 
 > - Resources I use daily
 > - Resources I use occasionally
 > - Resources I don't use but can be useful
+> - Tips & Tricks
 
 ## Resources I use daily
 
