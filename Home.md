@@ -45,6 +45,9 @@ This is obviously not an exhaustive list. Search yourself for videos about topic
 
 ## Resources I use occasionally
 
+### Satori Reader
+Satori Reader is a highly regarded site for reading practice. Lots of graded readers with built-in assistance. [satorireader.com](https://www.satorireader.com)
+
 ### Anki flashcards
 Do you like to augment your learning with flashcards? Anki is the heavyweight champ. To discover useful decks to install, I generally search Reddit, particularly /r/learnJapanese. (I guess that's another tip; that subreddit can be helpful.) [https://apps.ankiweb.net/](https://apps.ankiweb.net) Decks that I have found useful: [Genki 1 Vocab with Audio (3rd edition)](https://ankiweb.net/shared/info/609908380); [Japanese JLPT N5 Vocab & Kanji](https://ankiweb.net/shared/info/310759435)
 
